@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="sillycomacock.png">
+<SubTexture name="sillycomacock idle0000" x="2107" y="0" width="894" height="1176" frameX="-122" frameY="-65" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="sillycomacock idle0001" x="4107" y="0" width="917" height="1084" frameX="-135" frameY="-163" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="sillycomacock idle0002" x="4107" y="0" width="917" height="1084" frameX="-135" frameY="-163" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="sillycomacock idle0003" x="3063" y="1974" width="914" height="1140" frameX="-129" frameY="-110" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="sillycomacock idle0004" x="3063" y="1974" width="914" height="1140" frameX="-129" frameY="-110" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="sillycomacock idle0005" x="2107" y="0" width="894" height="1176" frameX="-122" frameY="-65" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="sillycomacock up0000" x="0" y="0" width="1056" height="1974" frameX="-165" frameY="-17" frameWidth="1280" frameHeight="2000" />
+<SubTexture name="sillycomacock up0001" x="1056" y="0" width="1051" height="1944" frameX="-176" frameY="-29" frameWidth="1280" frameHeight="2000" />
+<SubTexture name="sillycomacock left0000" x="0" y="1974" width="997" height="1165" frameX="-112" frameY="-58" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="sillycomacock left0001" x="2067" y="1974" width="996" height="1151" frameX="-92" frameY="-70" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="sillycomacock right0000" x="997" y="1974" width="1070" height="1161" frameX="-149" frameY="-43" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="sillycomacock right0001" x="3001" y="0" width="1106" height="1166" frameX="-164" frameY="-39" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="sillycomacock down0000" x="0" y="3139" width="1248" height="853" frameX="-14" frameY="-361" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="sillycomacock down0001" x="1248" y="3139" width="1265" height="846" frameX="0" frameY="-402" frameWidth="1280" frameHeight="1280" />
+</TextureAtlas>

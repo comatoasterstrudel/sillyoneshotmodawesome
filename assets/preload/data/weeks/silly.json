@@ -1,0 +1,22 @@
+{
+	"songs": [
+		["SillySong", "face", [255, 255, 255]]
+	],
+
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"weekBackground": "",
+
+	"storyName": "so silly",
+	"weekBefore": "",
+	"weekName": "so silly",
+	"startUnlocked": true,
+
+	"hideStoryMode": false,
+	"hideFreeplay": false,
+	"sections": [],
+	"difficulties": "Normal"
+}

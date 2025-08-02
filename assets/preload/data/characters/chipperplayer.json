@@ -1,0 +1,132 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-500,
+				456
+			],
+			"loop_point": 0,
+			"anim": "idle",
+			"fps": 24,
+			"name": "chipidle0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-403,
+				396
+			],
+			"loop_point": 0,
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "chipdown0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-517,
+				496
+			],
+			"loop_point": 0,
+			"anim": "singUP",
+			"fps": 24,
+			"name": "chipup0",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-502,
+				400
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop_point": 0,
+			"indices": [],
+			"name": "chipleft0"
+		},
+		{
+			"offsets": [
+				-555,
+				456
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop_point": 0,
+			"indices": [],
+			"name": "chipright0"
+		}
+	],
+	"sarvente_floating": false,
+	"no_antialiasing": false,
+	"death_props": {
+		"character": "bf-dead",
+		"loopSfx": "gameOver",
+		"endSfx": "gameOverEnd",
+		"startSfx": "fnf_loss_sfx",
+		"bpm": 100
+	},
+	"image": "characters/silly/ocsprites",
+	"position": [
+		-810,
+		295
+	],
+	"icon_props": {
+		"antialiasing": true,
+		"offsets": [
+			0,
+			-10
+		],
+		"name": "chip"
+	},
+	"trail_data": {
+		"diff": 0,
+		"enabled": false,
+		"length": 4,
+		"alpha": 1,
+		"delay": 24
+	},
+	"float_speed": 1,
+	"health_drain": false,
+	"selector_offsets": [
+		0,
+		0
+	],
+	"shake_screen": false,
+	"orbit": false,
+	"player": true,
+	"drain_floor": 0.1,
+	"healthbar_count": 1,
+	"flip_x": true,
+	"healthbar_colors": [
+		{
+			"blue": 33,
+			"red": 158,
+			"green": 83
+		},
+		{
+			"blue": 250,
+			"red": 250,
+			"green": 250
+		},
+		{
+			"blue": 250,
+			"red": 250,
+			"green": 250
+		}
+	],
+	"drain_amount": 0.01,
+	"camera_position": [
+		-670,
+		-40
+	],
+	"float_magnitude": 0,
+	"sing_duration": 4.8,
+	"scare_bf": false,
+	"scare_gf": false,
+	"scale": 0.5
+}

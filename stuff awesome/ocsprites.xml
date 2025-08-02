@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="ocsprites.png">
+<SubTexture name="chipidle0000" x="1718" y="2119" width="746" height="842" frameX="-173" frameY="-325" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="chipidle0001" x="1718" y="2119" width="746" height="842" frameX="-173" frameY="-325" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="chipidle0002" x="2464" y="2119" width="1040" height="825" frameX="-147" frameY="-335" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="chipidle0003" x="2464" y="2119" width="1040" height="825" frameX="-147" frameY="-335" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="chipidle0004" x="0" y="2119" width="921" height="883" frameX="-121" frameY="-305" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="chipidle0005" x="0" y="2119" width="921" height="883" frameX="-121" frameY="-305" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="chipidle0006" x="1051" y="1100" width="781" height="1015" frameX="-122" frameY="-192" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="chipidle0007" x="1051" y="1100" width="781" height="1015" frameX="-122" frameY="-192" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="chipidle0008" x="1832" y="1100" width="884" height="1010" frameX="-102" frameY="-198" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="chipidle0009" x="1832" y="1100" width="884" height="1010" frameX="-102" frameY="-198" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="chipdown0000" x="921" y="2119" width="797" height="877" frameX="-180" frameY="-227" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="chipdown0001" x="0" y="3002" width="817" height="807" frameX="-308" frameY="-366" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="chipdown0002" x="0" y="3002" width="817" height="807" frameX="-308" frameY="-366" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="chipleft0000" x="1163" y="0" width="875" height="1032" frameX="-76" frameY="-115" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="chipleft0001" x="2038" y="0" width="776" height="1020" frameX="-21" frameY="-61" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="chipleft0002" x="2038" y="0" width="776" height="1020" frameX="-21" frameY="-61" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="chipright0000" x="2814" y="0" width="1023" height="947" frameX="-181" frameY="-196" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="chipright0001" x="2814" y="947" width="846" height="914" frameX="-404" frameY="-231" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="chipright0002" x="2814" y="947" width="846" height="914" frameX="-404" frameY="-231" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="chipup0000" x="0" y="1100" width="1051" height="1019" frameX="-120" frameY="-131" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="chipup0001" x="0" y="0" width="1163" height="1100" frameX="-43" frameY="-14" frameWidth="1280" frameHeight="1280" />
+<SubTexture name="chipup0002" x="0" y="0" width="1163" height="1100" frameX="-43" frameY="-14" frameWidth="1280" frameHeight="1280" />
+</TextureAtlas>
